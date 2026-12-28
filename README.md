@@ -15,9 +15,9 @@ As a guide, an 80-second film with about 27 shots cost roughly $40 for the first
 
 ## Install
 
-**Claude (web or desktop):** download `ai-video-studio.zip` and upload it as it is. Depending on your version of the app, that is under Plugins > Add > Upload plugin, or under Customize > Skills > + > Create skill > Upload a skill.
+**Claude (web or desktop):** download `ai-video-studio.zip` from the [latest release](../../releases/latest) and upload it as it is. Don't use GitHub's green Code button for this, because its zip has a different folder name and the upload can fail. Depending on your version of the app, that is under Plugins > Add > Upload plugin, or under Customize > Skills > + > Create skill > Upload a skill.
 
-**Claude Code:** put the `ai-video-studio` folder in `~/.claude/skills/`. You also need Python, ffmpeg and fontconfig, plus `pip install opencv-python-headless pillow soundfile pyloudnorm` in a virtual environment.
+**Claude Code:** unzip the same file and put the `ai-video-studio` folder in `~/.claude/skills/`. You also need Python, ffmpeg and fontconfig, plus `pip install opencv-python-headless pillow soundfile pyloudnorm` in a virtual environment.
 
 ## Set up once
 
