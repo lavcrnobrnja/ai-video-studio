@@ -1,5 +1,7 @@
 # AI Video Studio
 
+![AI Video Studio](Claude-Video-Studio.jpeg)
+
 A skill that teaches Claude to make a short film with you, from first idea to finished video with voices, music and sound. Fal.ai makes the pictures and moving shots, ElevenLabs makes the audio, and Claude directs, edits and checks the work.
 
 It works in five steps, and you approve each one before the next starts: **concept, script, storyboard, voice, build**. Ideas and scripts cost nothing to change, and moving shots are the expensive part, so the film is settled before the real money is spent.
